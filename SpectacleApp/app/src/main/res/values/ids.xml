@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tvTitreOffre" type="id"/>
+    <item name="tvPrixOffre" type="id"/>
+    <item name="imgAfficheOffre" type="id"/>
+    <item name="badgePromo" type="id"/>
+</resources>

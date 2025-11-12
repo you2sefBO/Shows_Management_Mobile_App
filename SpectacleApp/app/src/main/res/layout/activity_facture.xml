@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/detail_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/primaryColor"
+        android:titleTextColor="@android:color/white"
+        android:elevation="4dp"
+        app:title="Facture"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        />
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="1">
+
+        <TableRow>
+            <TextView android:text="@string/spectacle" android:textStyle="bold" />
+            <TextView android:id="@+id/valTitre" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="@string/nombre_places" android:textStyle="bold" />
+            <TextView android:id="@+id/valNombrePlaces" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="@string/prix_unitaire" android:textStyle="bold" />
+            <TextView android:id="@+id/valPrixUnitaire" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="@string/montant_total" android:textStyle="bold" />
+            <TextView android:id="@+id/valMontantTotal" />
+        </TableRow>
+    </TableLayout>
+
+    <TextView
+        android:text="@string/mode_de_paiement"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content" />
+
+    <RadioGroup
+        android:id="@+id/radioGroupPaiement"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton android:id="@+id/radioCarte" android:text="@string/carte_bancaire"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent" />
+        <RadioButton android:id="@+id/radioPoste" android:text="@string/poste"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent" />
+        <RadioButton android:id="@+id/radioEspeces" android:text="@string/esp_ces"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnPayer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:background="@color/primaryColor"
+        android:text="@string/payer"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/btnPartagerFacture"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/partager_la_facture"
+        android:enabled="false"
+        android:layout_marginTop="12dp" />
+</LinearLayout>

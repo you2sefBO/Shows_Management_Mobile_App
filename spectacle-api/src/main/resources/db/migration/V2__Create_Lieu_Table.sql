@@ -1,0 +1,6 @@
+CREATE TABLE Lieu (
+    idLieu INT AUTO_INCREMENT PRIMARY KEY ,
+    NomLieu VARCHAR(50) NOT NULL,
+    Adresse VARCHAR(100) NOT NULL,
+    capacite INT NOT NULL
+);
